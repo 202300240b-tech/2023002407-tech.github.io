@@ -1,0 +1,187 @@
+/* ===== BOTONES DEL NAV (IMPORTANTE) ===== */
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    background-color: lightgray;
+    color: black;
+
+    /* OBLIGATORIO: TODAS LAS MEDIDAS */
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* ===== BLOQUES PRINCIPALES ===== */
+header, main, footer {
+    background-color: #ddd;
+    color: black;
+
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* EJERCICIO1 */
+.tarjeta {
+
+    /* TAMAÑO OBLIGATORIO */
+    min-width: 300px;
+    min-height: 150px;
+
+    /* COLORES */
+    background-color: lightblue;
+    color: black;
+
+    /* MARGIN (EXACTO) */
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    /* PADDING (EXACTO) */
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    /* BORDER (CADA LADO DIFERENTE) */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS (CADA ESQUINA DIFERENTE) */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/*palabra */
+span {
+    background-color: yellow;
+    color: black;
+}
+
+/* ===== CAJA PRINCIPAL ===== */
+.contenido {
+
+    /* TAMAÑO OBLIGATORIO */
+    min-width: 300px;
+    min-height: 150px;
+
+    /* COLORES */
+    background-color: lightgreen;
+    color: black;
+
+    /* MARGIN (4 LADOS DIFERENTES) */
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    /* PADDING (4 LADOS DIFERENTES) */
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    /* BORDER (4 LADOS DIFERENTES) */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER RADIUS (4 ESQUINAS DIFERENTES) */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+/* ===== BLOQUES (OBLIGATORIO) ===== */
+.bloque {
+    width: 100%;
+    min-height: 100px;
+
+    background-color: #ddd;
+    color: black;
+
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* ===== CONTENEDOR FLEX ===== */
+.contenedor {
+    display: flex;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.principal {
+    width: 60%;
+    background-color: lightyellow;
+}
+
+/* ===== BARRA LATERAL ===== */
+.lateral {
+    width: 30%;
+    background-color: lightcoral;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* CONTENEDOR GENERAL PARA CENTRAR TODO */
+body {
+    width: 90%;
+    margin: 0 auto;
+}
